@@ -9,7 +9,10 @@ from alembic import context
 
 from app.db.base import Base
 from decouple import config as env_config
-from app.db import models
+
+# Import all models so Alembic can detect them
+# This ensures all models are registered with Base.metadata
+from app.account.models import User, RefreshToken  # noqa: F401
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.
