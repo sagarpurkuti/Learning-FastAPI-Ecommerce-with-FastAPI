@@ -7,7 +7,7 @@ OR
 > fastapi dev app/main.py
 
 
-> pip install "fastapi[standard]" "sqlalchemy[asyncio]" alembic python-decouple aiomysql
+> pip install "fastapi[standard]" "sqlalchemy[asyncio]" alembic python-decouple aiomysql python-jose[cryptography] passlib[bcrypt] cryptography
 
 ⚙️ Alembic Setup (Async)
 
